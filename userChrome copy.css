@@ -1,0 +1,26 @@
+/* ==========================================================================
+   Variables
+   ========================================================================== */
+:root {
+    /* Tabs */
+    --tab-selected-outline-color: transparent !important;
+    --tab-outline: none !important;
+    --tab-selected-outline: none !important;
+
+    /* Focus rings */
+    --focus-outline-color: transparent !important;
+    --toolbar-field-focus-border-color: transparent !important;
+    --urlbar-box-focus-color: transparent !important;
+
+    /* Borders */
+    --urlbar-popup-border-color: transparent !important;
+    --arrowpanel-border-color: transparent !important;
+    --urlbar-input-container-border: none !important;
+    --urlbar-input-container-border-color: transparent !important;
+
+    /* URL bar background */
+    --toolbar-field-background-color: transparent !important;
+    --urlbar-box-bgcolor: transparent !important;
+}
+
+
