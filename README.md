@@ -5,7 +5,7 @@ A clean UI config for Firefox.
 ## Description
 
 On September 29, 2026 the Firefox UX Team rolled out a new design called Nova that no one asked for.
-I will use userChrome, a css file that holds styles for the firefox ui to create a minimal UI.
+I will use userChrome.css, a CSS file that holds styles for the Firefox UI to create a minimal UI.
 
 ## Get Started
 
@@ -14,6 +14,6 @@ I will use userChrome, a css file that holds styles for the firefox ui to create
 3. Download the userChrome.css file.
 4. In the top right corner press the menu (☰)
 5. Click Help and Report, then More Troubleshooting Information
-6. Under Application Basics Find profile Folder and press show in finder
+6. Under Application Basics find Profile Folder and press Show in Finder
 7. Create folder named chrome and move the userChrome.css file into it
 8. Restart Firefox.
