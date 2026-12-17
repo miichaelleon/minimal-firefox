@@ -1,32 +1,19 @@
 # Minimal Firefox
 
-A clean, distraction-free dark setup for Firefox.
+A clean UI config for Firefox.
 
-| Before (Default Firefox) | After (Minimal Firefox) |
-| :---: | :---: |
-| ![Before](./before.png) | ![After](./preview.png) |
+## Description
 
-## What This Does
-- **Removes clutter:** Hides the sidebar button, bookmarks bar, VPN icon, and extra toolbar buttons[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
-- **Cleaner address bar:** Expands the search/URL bar across the top without extra borders[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span).
-- **Distraction-free New Tab:** Removes news articles, sponsored links, and widgets[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span).
+On September 29, 2026 the Firefox UX Team rolled out a new design called Nova that no one asked for.
+I will use userChrome, a css file that holds styles for the firefox ui to create a minimal UI.
 
-## Step 1: Download the File
-1. Click on **`userChrome.css`** in the file list above.
-2. Click the **Download raw file** button (the downward arrow icon in the top-right corner of the file viewer) to save `userChrome.css` to your computer.
+## Get Started
 
-## Step 2: Install the Theme (Optional)
-- Install **[Theme Name](https://addons.mozilla.org/en-US/firefox/addon/...)** for the matching dark color palette[span_6](start_span)[span_6](end_span).
-
-## Step 3: Enable Custom Styles in Firefox
-1. Open a new tab in Firefox, type `about:config` into the address bar, and press **Enter**.
-2. Click **Accept the Risk and Continue** if a warning appears.
-3. Paste `toolkit.legacyUserProfileCustomizations.stylesheets` into the search bar.
-4. Double-click the result (or click the toggle button on the right) so its value changes from `false` to **`true`**.
-
-## Step 4: Add the File to Your Profile Folder
-1. Open a new tab, type `about:support`, and press **Enter**.
-2. Look for **Profile Folder** in the table and click **Open Folder** (Windows/Linux) or **Show in Finder** (Mac).
-3. Inside the folder that opens, create a new folder named **`chrome`** (all lowercase).
-4. Move the downloaded `userChrome.css` file into that `chrome` folder.
-5. Completely quit and reopen Firefox.
+1. Type `about:config` into the search bar and press Enter/Return. Click the button, `Accept the Risk and Continue`.
+2. In the searchbox in this page, type `toolkit.legacyUserProfileCustomizations.stylesheets`. Double click that box so that the value goes from false to true.
+3. Download the userChrome.css file.
+4. In the top right corner press the menu (☰)
+5. Click Help and Report, then More Troubleshooting Information
+6. Under Application Basics Find profile Folder and press show in finder
+7. Create folder named chrome and move the userChrome.css file into it
+8. Restart Firefox.
