@@ -4,7 +4,7 @@ A clean, distraction-free dark setup for Firefox.
 
 | Before (Default Firefox) | After (Minimal Firefox) |
 | :---: | :---: |
-| ![Before](./before.png) | ![After](./after.png) |
+| ![Before](./before.png) | ![After](./preview.png) |
 
 ## What This Does
 - **Removes clutter:** Hides the sidebar button, bookmarks bar, VPN icon, and extra toolbar buttons[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
